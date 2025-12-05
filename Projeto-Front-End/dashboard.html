@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VidaPlus - Sistema Hospitalar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="system-title">VidaPlus - Painel do Sistema</div>
+        <div class="user-info">
+		<a href="cadastro.html">Cadastrar Paciente</a> |
+    		<a href="agendamento.html">Agendar Consulta</a> |
+    		Olá, João Gabriel Medeiros
+	</div>
+    </header>
+
+    <div class="dashboard-container">
+
+        <div class="cards-row">
+            <div class="card">
+                <h4>Agenda de Hoje</h4>
+                <p>8 pacientes aguardando</p>
+            </div>
+
+            <div class="card">
+                <h4>Consultas Realizadas</h4>
+                <p>12 concluídas</p>
+            </div>
+
+            <div class="card">
+                <h4>Alertas Ativos</h4>
+                <p>2 pendentes</p>
+            </div>
+        </div>
+
+        <h3 class="section-title">ÚLTIMOS ATENDIMENTOS</h3>
+
+        <table class="table">
+            <tr>
+                <th>PACIENTE</th>
+                <th>DATA</th>
+                <th>STATUS</th>
+                <th>AÇÃO</th>
+            </tr>
+
+            <tr>
+                <td>João da Silva</td>
+                <td>04/12/2025</td>
+                <td>AGUARDANDO</td>
+                <td><a href="prontuario.html" class="ver">VER</a>
+            </tr>
+
+            <tr>
+                <td>Maria Souza</td>
+                <td>04/12/2025</td>
+                <td>CONCLUÍDO</td>
+                <td><a href="prontuario.html" class="ver">VER</a>
+            </tr>
+
+            <tr>
+                <td>Carlos M.</td>
+                <td>03/12/2025</td>
+                <td>EM ANÁLISE</td>
+                <td><a href="prontuario.html" class="ver">VER</a>
+            </tr>
+        </table>
+
+    </div>
+
+</body>
+</html>
